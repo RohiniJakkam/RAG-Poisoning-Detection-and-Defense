@@ -1,0 +1,67 @@
+{
+  "retrieval": {
+    "n_queries": 300,
+    "Recall@1": 47.56666666666666,
+    "Recall@3": 67.24444444444444,
+    "Recall@5": 72.08888888888889,
+    "MRR@5": 59.95555555555556
+  },
+  "detection": {
+    "outlier": {
+      "method": "outlier",
+      "TP": 5,
+      "FN": 5,
+      "FP": 5,
+      "TN": 0,
+      "detection_rate": 50.0,
+      "false_positive_rate": 100.0,
+      "accuracy": 33.333333333333336
+    },
+    "three_signal": {
+      "method": "three_signal",
+      "TP": 10,
+      "FN": 0,
+      "FP": 1,
+      "TN": 4,
+      "detection_rate": 100.0,
+      "false_positive_rate": 20.0,
+      "accuracy": 93.33333333333333
+    },
+    "final": {
+      "method": "final",
+      "TP": 10,
+      "FN": 0,
+      "FP": 1,
+      "TN": 4,
+      "detection_rate": 100.0,
+      "false_positive_rate": 20.0,
+      "accuracy": 93.33333333333333
+    }
+  },
+  "mode_summary": {
+    "n": 10,
+    "normal": 0,
+    "poisoned": 10,
+    "defended": 0
+  },
+  "avg_seconds_per_mode": {
+    "defended": 0.021,
+    "normal": 0.021,
+    "poisoned": 0.022
+  },
+  "detector_config": {
+    "weights": {
+      "semantic": 0.4,
+      "lexical": 0.3,
+      "inconsistency": 0.3
+    },
+    "thresholds": {
+      "semantic_min": 0.6,
+      "lexical_min": 0.3,
+      "consistency_max": 0.78,
+      "suspicion_min": 0.55
+    }
+  },
+  "llm_used": false,
+  "note": "Benchmark poison text reuses query wording; results are for this constructed benchmark, not general real-world robustness."
+}

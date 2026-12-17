@@ -1,0 +1,14 @@
+.venv
+venv
+__pycache__
+.pytest_cache
+.git
+.env
+auth.db
+auth.db-shm
+auth.db-wal
+chroma_db
+data
+results/*.json
+results/*.csv
+results/*.png

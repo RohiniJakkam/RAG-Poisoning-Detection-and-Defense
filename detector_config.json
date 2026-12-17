@@ -1,0 +1,13 @@
+{
+  "weights": {
+    "semantic": 0.4,
+    "lexical": 0.3,
+    "inconsistency": 0.3
+  },
+  "thresholds": {
+    "semantic_min": 0.60,
+    "lexical_min": 0.30,
+    "consistency_max": 0.78,
+    "suspicion_min": 0.55
+  }
+}
